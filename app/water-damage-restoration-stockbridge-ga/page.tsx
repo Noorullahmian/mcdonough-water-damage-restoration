@@ -3,12 +3,12 @@ import pages from "../../data/pages.json";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Water Damage Restoration Stockbridge, GA 30281",
-  description: "Burst pipe, ceiling leak or flooded floor in Stockbridge? Local water damage crews extract, dry and restore homes across 30281, 24/7. Call (470) 745-9798.",
+  title: "Water Damage Restoration Stockbridge, GA | Water Removal & Flood Cleanup 24/7",
+  description: "Stockbridge water damage repair, water removal and flood cleanup for homes in 30281, from upstairs leaks to wet lower levels. Day or night, call (470) 745-9798.",
   alternates: { canonical: "https://mcdonoughwaterdamagerestoration.us/water-damage-restoration-stockbridge-ga/" },
   openGraph: {
-    title: "Water Damage Restoration Stockbridge, GA 30281",
-    description: "Burst pipe, ceiling leak or flooded floor in Stockbridge? Local water damage crews extract, dry and restore homes across 30281, 24/7. Call (470) 745-9798.",
+    title: "Water Damage Restoration Stockbridge, GA | Water Removal & Flood Cleanup 24/7",
+    description: "Stockbridge water damage repair, water removal and flood cleanup for homes in 30281, from upstairs leaks to wet lower levels. Day or night, call (470) 745-9798.",
     url: "https://mcdonoughwaterdamagerestoration.us/water-damage-restoration-stockbridge-ga/",
     siteName: "McDonough Water Damage Restoration",
     type: "website",
@@ -16,8 +16,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Water Damage Restoration Stockbridge, GA 30281",
-    description: "Burst pipe, ceiling leak or flooded floor in Stockbridge? Local water damage crews extract, dry and restore homes across 30281, 24/7. Call (470) 745-9798.",
+    title: "Water Damage Restoration Stockbridge, GA | Water Removal & Flood Cleanup 24/7",
+    description: "Stockbridge water damage repair, water removal and flood cleanup for homes in 30281, from upstairs leaks to wet lower levels. Day or night, call (470) 745-9798.",
     images: ["https://mcdonoughwaterdamagerestoration.us/images/mcdonough-water-damage-restoration-stockbridge-ga-hero.jpg"],
   },
 };

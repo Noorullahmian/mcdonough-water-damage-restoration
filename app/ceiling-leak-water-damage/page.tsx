@@ -3,12 +3,12 @@ import pages from "../../data/pages.json";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Ceiling Water Damage Repair McDonough, GA",
-  description: "Water dripping from your ceiling in McDonough? We find the source, dry the attic and ceiling, and repair the damage, 24/7. Call (470) 745-9798.",
+  title: "Ceiling Leak & Water Stain Repair McDonough, GA | Roof, Pipe, AC",
+  description: "Water stain or drip in your McDonough ceiling? We find the leak, dry the attic and the ceiling, and repair it so it matches. Call (470) 745-9798, 24/7.",
   alternates: { canonical: "https://mcdonoughwaterdamagerestoration.us/ceiling-leak-water-damage/" },
   openGraph: {
-    title: "Ceiling Water Damage Repair McDonough, GA",
-    description: "Water dripping from your ceiling in McDonough? We find the source, dry the attic and ceiling, and repair the damage, 24/7. Call (470) 745-9798.",
+    title: "Ceiling Leak & Water Stain Repair McDonough, GA | Roof, Pipe, AC",
+    description: "Water stain or drip in your McDonough ceiling? We find the leak, dry the attic and the ceiling, and repair it so it matches. Call (470) 745-9798, 24/7.",
     url: "https://mcdonoughwaterdamagerestoration.us/ceiling-leak-water-damage/",
     siteName: "McDonough Water Damage Restoration",
     type: "website",
@@ -16,8 +16,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Ceiling Water Damage Repair McDonough, GA",
-    description: "Water dripping from your ceiling in McDonough? We find the source, dry the attic and ceiling, and repair the damage, 24/7. Call (470) 745-9798.",
+    title: "Ceiling Leak & Water Stain Repair McDonough, GA | Roof, Pipe, AC",
+    description: "Water stain or drip in your McDonough ceiling? We find the leak, dry the attic and the ceiling, and repair it so it matches. Call (470) 745-9798, 24/7.",
     images: ["https://mcdonoughwaterdamagerestoration.us/images/mcdonough-ceiling-leak-water-damage-hero.jpg"],
   },
 };

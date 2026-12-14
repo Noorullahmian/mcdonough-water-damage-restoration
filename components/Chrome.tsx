@@ -87,7 +87,7 @@ export function Header({ current: _current }: { current: string }) {
           <Link href="/about-us/" className="nav-link">About</Link>
           <Link href="/contact-us/" className="nav-link">Contact</Link>
         </nav>
-        <a className="header-call" href={TEL}>Call {PHONE}</a>
+        <a className="header-call" href={TEL}>{PHONE}</a>
         <button type="button" className="menu-btn" aria-expanded={open} onClick={() => setOpen((v) => !v)}>Menu</button>
       </div>
       <div className={`mobile-nav${open ? " open" : ""}`}>
@@ -96,7 +96,7 @@ export function Header({ current: _current }: { current: string }) {
         <details><summary>Service Areas</summary>{AREAS.map(([n, h]) => <Link key={h} href={h} onClick={() => setOpen(false)}>{n}</Link>)}</details>
         <Link href="/about-us/" onClick={() => setOpen(false)}>About</Link>
         <Link href="/contact-us/" onClick={() => setOpen(false)}>Contact</Link>
-        <Link href={TEL}>Call {PHONE}</Link>
+        <Link href={TEL}>{PHONE}</Link>
       </div>
       </header>
     </>
@@ -132,7 +132,7 @@ export function Footer() {
       <div className="footer-bottom">
         © 2026 McDonough Water Damage Restoration · <Link href="/about-us/">About</Link> · <Link href="/contact-us/">Contact</Link> · <Link href="/privacy-policy/">Privacy Policy</Link> · <Link href="/terms-of-use/">Terms</Link>
       </div>
-      <a className="callbar" href={TEL}>📞 Call Now {PHONE}</a>
+      <a className="callbar" href={TEL}>{PHONE}</a>
     </footer>
   );
 }

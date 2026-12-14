@@ -3,11 +3,11 @@ import pages from "../../data/pages.json";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Water Damage Restoration Jonesboro, GA 30238",
+  title: "Water Damage Restoration Jonesboro, GA | 24/7 Water Extraction",
   description: "Sewer backup, burst pipe or flooded floors in Jonesboro? Local water damage crews extract, disinfect and dry homes across 30238 and 30236, 24/7.",
   alternates: { canonical: "https://mcdonoughwaterdamagerestoration.us/water-damage-restoration-jonesboro-ga/" },
   openGraph: {
-    title: "Water Damage Restoration Jonesboro, GA 30238",
+    title: "Water Damage Restoration Jonesboro, GA | 24/7 Water Extraction",
     description: "Sewer backup, burst pipe or flooded floors in Jonesboro? Local water damage crews extract, disinfect and dry homes across 30238 and 30236, 24/7.",
     url: "https://mcdonoughwaterdamagerestoration.us/water-damage-restoration-jonesboro-ga/",
     siteName: "McDonough Water Damage Restoration",
@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Water Damage Restoration Jonesboro, GA 30238",
+    title: "Water Damage Restoration Jonesboro, GA | 24/7 Water Extraction",
     description: "Sewer backup, burst pipe or flooded floors in Jonesboro? Local water damage crews extract, disinfect and dry homes across 30238 and 30236, 24/7.",
     images: ["https://mcdonoughwaterdamagerestoration.us/images/mcdonough-water-damage-restoration-jonesboro-ga-hero.jpg"],
   },

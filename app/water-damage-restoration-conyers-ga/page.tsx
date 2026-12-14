@@ -3,12 +3,12 @@ import pages from "../../data/pages.json";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Water Damage Restoration Conyers, GA 30094",
-  description: "Flooding, crawl space water or a burst pipe in Conyers? Local water damage crews extract, disinfect and dry homes across Rockdale County, 24/7.",
+  title: "Flood Damage Restoration & Cleanup Conyers, GA | Rockdale County",
+  description: "Flood water cleanup, basement water damage and storm repair in Conyers and Rockdale County. Crews pump out, disinfect and dry homes 24/7. Call (470) 745-9798.",
   alternates: { canonical: "https://mcdonoughwaterdamagerestoration.us/water-damage-restoration-conyers-ga/" },
   openGraph: {
-    title: "Water Damage Restoration Conyers, GA 30094",
-    description: "Flooding, crawl space water or a burst pipe in Conyers? Local water damage crews extract, disinfect and dry homes across Rockdale County, 24/7.",
+    title: "Flood Damage Restoration & Cleanup Conyers, GA | Rockdale County",
+    description: "Flood water cleanup, basement water damage and storm repair in Conyers and Rockdale County. Crews pump out, disinfect and dry homes 24/7. Call (470) 745-9798.",
     url: "https://mcdonoughwaterdamagerestoration.us/water-damage-restoration-conyers-ga/",
     siteName: "McDonough Water Damage Restoration",
     type: "website",
@@ -16,8 +16,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Water Damage Restoration Conyers, GA 30094",
-    description: "Flooding, crawl space water or a burst pipe in Conyers? Local water damage crews extract, disinfect and dry homes across Rockdale County, 24/7.",
+    title: "Flood Damage Restoration & Cleanup Conyers, GA | Rockdale County",
+    description: "Flood water cleanup, basement water damage and storm repair in Conyers and Rockdale County. Crews pump out, disinfect and dry homes 24/7. Call (470) 745-9798.",
     images: ["https://mcdonoughwaterdamagerestoration.us/images/mcdonough-water-damage-restoration-conyers-ga-hero.jpg"],
   },
 };

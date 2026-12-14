@@ -3,11 +3,11 @@ import pages from "../../data/pages.json";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Contact Us 24/7 | Emergency Water Damage Help McDonough, GA",
+  title: "Contact Us | 24/7 Water Damage Help in McDonough, GA",
   description: "Water damage in McDonough or Henry County? Call (470) 745-9798 any hour or send a request, and a local water damage crew is on the way.",
   alternates: { canonical: "https://mcdonoughwaterdamagerestoration.us/contact-us/" },
   openGraph: {
-    title: "Contact Us 24/7 | Emergency Water Damage Help McDonough, GA",
+    title: "Contact Us | 24/7 Water Damage Help in McDonough, GA",
     description: "Water damage in McDonough or Henry County? Call (470) 745-9798 any hour or send a request, and a local water damage crew is on the way.",
     url: "https://mcdonoughwaterdamagerestoration.us/contact-us/",
     siteName: "McDonough Water Damage Restoration",
@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Contact Us 24/7 | Emergency Water Damage Help McDonough, GA",
+    title: "Contact Us | 24/7 Water Damage Help in McDonough, GA",
     description: "Water damage in McDonough or Henry County? Call (470) 745-9798 any hour or send a request, and a local water damage crew is on the way.",
     images: ["https://mcdonoughwaterdamagerestoration.us/images/mcdonough-contact-us-hero.jpg"],
   },

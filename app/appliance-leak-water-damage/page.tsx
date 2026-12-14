@@ -3,12 +3,12 @@ import pages from "../../data/pages.json";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Washing Machine & Appliance Leak Water Damage McDonough, GA",
-  description: "Washer overflow, dishwasher leak or fridge line leak in your McDonough home? We dry floors, cabinets and ceilings below, 24/7. Call (470) 745-9798.",
+  title: "Appliance Leak & Overflow Water Damage McDonough, GA | Washer, Fridge",
+  description: "Washer overflow, dishwasher leak or fridge line leak in McDonough? We dry the floors, cabinets and the ceiling below, any hour. Call (470) 745-9798.",
   alternates: { canonical: "https://mcdonoughwaterdamagerestoration.us/appliance-leak-water-damage/" },
   openGraph: {
-    title: "Washing Machine & Appliance Leak Water Damage McDonough, GA",
-    description: "Washer overflow, dishwasher leak or fridge line leak in your McDonough home? We dry floors, cabinets and ceilings below, 24/7. Call (470) 745-9798.",
+    title: "Appliance Leak & Overflow Water Damage McDonough, GA | Washer, Fridge",
+    description: "Washer overflow, dishwasher leak or fridge line leak in McDonough? We dry the floors, cabinets and the ceiling below, any hour. Call (470) 745-9798.",
     url: "https://mcdonoughwaterdamagerestoration.us/appliance-leak-water-damage/",
     siteName: "McDonough Water Damage Restoration",
     type: "website",
@@ -16,8 +16,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Washing Machine & Appliance Leak Water Damage McDonough, GA",
-    description: "Washer overflow, dishwasher leak or fridge line leak in your McDonough home? We dry floors, cabinets and ceilings below, 24/7. Call (470) 745-9798.",
+    title: "Appliance Leak & Overflow Water Damage McDonough, GA | Washer, Fridge",
+    description: "Washer overflow, dishwasher leak or fridge line leak in McDonough? We dry the floors, cabinets and the ceiling below, any hour. Call (470) 745-9798.",
     images: ["https://mcdonoughwaterdamagerestoration.us/images/mcdonough-appliance-leak-water-damage-hero.jpg"],
   },
 };

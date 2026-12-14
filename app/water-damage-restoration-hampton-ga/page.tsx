@@ -3,11 +3,11 @@ import pages from "../../data/pages.json";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Water Damage Restoration Hampton, GA 30228",
+  title: "Water Damage Restoration Company Hampton, GA 30228 | Storm & Crawl Space",
   description: "Storm damage, crawl space water or a burst pipe in Hampton? Local water damage crews extract, dry and restore homes across 30228, 24/7. Call (470) 745-9798.",
   alternates: { canonical: "https://mcdonoughwaterdamagerestoration.us/water-damage-restoration-hampton-ga/" },
   openGraph: {
-    title: "Water Damage Restoration Hampton, GA 30228",
+    title: "Water Damage Restoration Company Hampton, GA 30228 | Storm & Crawl Space",
     description: "Storm damage, crawl space water or a burst pipe in Hampton? Local water damage crews extract, dry and restore homes across 30228, 24/7. Call (470) 745-9798.",
     url: "https://mcdonoughwaterdamagerestoration.us/water-damage-restoration-hampton-ga/",
     siteName: "McDonough Water Damage Restoration",
@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Water Damage Restoration Hampton, GA 30228",
+    title: "Water Damage Restoration Company Hampton, GA 30228 | Storm & Crawl Space",
     description: "Storm damage, crawl space water or a burst pipe in Hampton? Local water damage crews extract, dry and restore homes across 30228, 24/7. Call (470) 745-9798.",
     images: ["https://mcdonoughwaterdamagerestoration.us/images/mcdonough-water-damage-restoration-hampton-ga-hero.jpg"],
   },

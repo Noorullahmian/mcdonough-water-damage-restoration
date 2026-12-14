@@ -3,12 +3,12 @@ import pages from "../../data/pages.json";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Commercial Water Damage Restoration McDonough, GA",
-  description: "Water damage at your McDonough business, office or rental? We remove water, dry the building and keep downtime low, 24/7. Call (470) 745-9798.",
+  title: "Commercial Water Damage Restoration & Repair | McDonough, GA 24/7",
+  description: "Water damage at your McDonough office, store, warehouse or rental? Call (470) 745-9798. Crews dry the building, repair the damage and plan around your hours.",
   alternates: { canonical: "https://mcdonoughwaterdamagerestoration.us/commercial-water-damage/" },
   openGraph: {
-    title: "Commercial Water Damage Restoration McDonough, GA",
-    description: "Water damage at your McDonough business, office or rental? We remove water, dry the building and keep downtime low, 24/7. Call (470) 745-9798.",
+    title: "Commercial Water Damage Restoration & Repair | McDonough, GA 24/7",
+    description: "Water damage at your McDonough office, store, warehouse or rental? Call (470) 745-9798. Crews dry the building, repair the damage and plan around your hours.",
     url: "https://mcdonoughwaterdamagerestoration.us/commercial-water-damage/",
     siteName: "McDonough Water Damage Restoration",
     type: "website",
@@ -16,8 +16,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Commercial Water Damage Restoration McDonough, GA",
-    description: "Water damage at your McDonough business, office or rental? We remove water, dry the building and keep downtime low, 24/7. Call (470) 745-9798.",
+    title: "Commercial Water Damage Restoration & Repair | McDonough, GA 24/7",
+    description: "Water damage at your McDonough office, store, warehouse or rental? Call (470) 745-9798. Crews dry the building, repair the damage and plan around your hours.",
     images: ["https://mcdonoughwaterdamagerestoration.us/images/mcdonough-commercial-water-damage-hero.jpg"],
   },
 };

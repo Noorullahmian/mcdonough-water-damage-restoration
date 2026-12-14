@@ -3,12 +3,12 @@ import pages from "../../data/pages.json";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Water Damage Drying McDonough, GA",
-  description: "Walls, floors or ceilings still wet after a leak in McDonough? We dry your home to a measured standard with commercial equipment. Call (470) 745-9798.",
+  title: "Structural Drying & Water Mitigation McDonough, GA | Structural Water Damage",
+  description: "Walls, floors or framing still wet after a leak in McDonough? We dry the structure to a measured standard, then handle the structural repair. Call (470) 745-9798.",
   alternates: { canonical: "https://mcdonoughwaterdamagerestoration.us/structural-drying/" },
   openGraph: {
-    title: "Water Damage Drying McDonough, GA",
-    description: "Walls, floors or ceilings still wet after a leak in McDonough? We dry your home to a measured standard with commercial equipment. Call (470) 745-9798.",
+    title: "Structural Drying & Water Mitigation McDonough, GA | Structural Water Damage",
+    description: "Walls, floors or framing still wet after a leak in McDonough? We dry the structure to a measured standard, then handle the structural repair. Call (470) 745-9798.",
     url: "https://mcdonoughwaterdamagerestoration.us/structural-drying/",
     siteName: "McDonough Water Damage Restoration",
     type: "website",
@@ -16,8 +16,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Water Damage Drying McDonough, GA",
-    description: "Walls, floors or ceilings still wet after a leak in McDonough? We dry your home to a measured standard with commercial equipment. Call (470) 745-9798.",
+    title: "Structural Drying & Water Mitigation McDonough, GA | Structural Water Damage",
+    description: "Walls, floors or framing still wet after a leak in McDonough? We dry the structure to a measured standard, then handle the structural repair. Call (470) 745-9798.",
     images: ["https://mcdonoughwaterdamagerestoration.us/images/mcdonough-structural-drying-hero.jpg"],
   },
 };

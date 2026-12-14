@@ -3,12 +3,12 @@ import pages from "../../data/pages.json";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Sewage Backup Cleanup McDonough, GA 24/7 Black Water Removal",
-  description: "Sewage coming up in your McDonough home? Stop using water and call (470) 745-9798. We remove, disinfect and dry sewage-damaged areas, 24/7.",
+  title: "Sewage Cleanup Services McDonough, GA | Sewage Backup & Damage Cleanup 24/7",
+  description: "Sewage backup in your McDonough home? Stop using water and call (470) 745-9798. Our sewage cleanup crew removes it, disinfects and dries the area, any hour.",
   alternates: { canonical: "https://mcdonoughwaterdamagerestoration.us/sewage-backup-cleanup/" },
   openGraph: {
-    title: "Sewage Backup Cleanup McDonough, GA 24/7 Black Water Removal",
-    description: "Sewage coming up in your McDonough home? Stop using water and call (470) 745-9798. We remove, disinfect and dry sewage-damaged areas, 24/7.",
+    title: "Sewage Cleanup Services McDonough, GA | Sewage Backup & Damage Cleanup 24/7",
+    description: "Sewage backup in your McDonough home? Stop using water and call (470) 745-9798. Our sewage cleanup crew removes it, disinfects and dries the area, any hour.",
     url: "https://mcdonoughwaterdamagerestoration.us/sewage-backup-cleanup/",
     siteName: "McDonough Water Damage Restoration",
     type: "website",
@@ -16,8 +16,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Sewage Backup Cleanup McDonough, GA 24/7 Black Water Removal",
-    description: "Sewage coming up in your McDonough home? Stop using water and call (470) 745-9798. We remove, disinfect and dry sewage-damaged areas, 24/7.",
+    title: "Sewage Cleanup Services McDonough, GA | Sewage Backup & Damage Cleanup 24/7",
+    description: "Sewage backup in your McDonough home? Stop using water and call (470) 745-9798. Our sewage cleanup crew removes it, disinfects and dries the area, any hour.",
     images: ["https://mcdonoughwaterdamagerestoration.us/images/mcdonough-sewage-backup-cleanup-hero.jpg"],
   },
 };

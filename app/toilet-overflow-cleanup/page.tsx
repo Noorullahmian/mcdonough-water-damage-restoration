@@ -3,11 +3,11 @@ import pages from "../../data/pages.json";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Toilet Overflow Cleanup McDonough, GA",
+  title: "Toilet Overflow & Bathroom Leak Cleanup McDonough, GA | 24/7",
   description: "Toilet overflowed or bathroom leaking into the ceiling below in McDonough? We clean, sanitize and dry it properly, 24/7. Call (470) 745-9798.",
   alternates: { canonical: "https://mcdonoughwaterdamagerestoration.us/toilet-overflow-cleanup/" },
   openGraph: {
-    title: "Toilet Overflow Cleanup McDonough, GA",
+    title: "Toilet Overflow & Bathroom Leak Cleanup McDonough, GA | 24/7",
     description: "Toilet overflowed or bathroom leaking into the ceiling below in McDonough? We clean, sanitize and dry it properly, 24/7. Call (470) 745-9798.",
     url: "https://mcdonoughwaterdamagerestoration.us/toilet-overflow-cleanup/",
     siteName: "McDonough Water Damage Restoration",
@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Toilet Overflow Cleanup McDonough, GA",
+    title: "Toilet Overflow & Bathroom Leak Cleanup McDonough, GA | 24/7",
     description: "Toilet overflowed or bathroom leaking into the ceiling below in McDonough? We clean, sanitize and dry it properly, 24/7. Call (470) 745-9798.",
     images: ["https://mcdonoughwaterdamagerestoration.us/images/mcdonough-toilet-overflow-cleanup-hero.jpg"],
   },

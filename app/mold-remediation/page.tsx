@@ -3,12 +3,12 @@ import pages from "../../data/pages.json";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Mold Remediation McDonough, GA",
-  description: "Musty smell or mold after a leak in your McDonough home? We contain it, remove it and fix the moisture behind it. Call (470) 745-9798.",
+  title: "Mold Remediation & Removal McDonough, GA | Mold Inspection After Leaks",
+  description: "Musty smell or mold after a leak in McDonough? We inspect, contain and remove it, then fix the moisture so it stays gone. Call (470) 745-9798.",
   alternates: { canonical: "https://mcdonoughwaterdamagerestoration.us/mold-remediation/" },
   openGraph: {
-    title: "Mold Remediation McDonough, GA",
-    description: "Musty smell or mold after a leak in your McDonough home? We contain it, remove it and fix the moisture behind it. Call (470) 745-9798.",
+    title: "Mold Remediation & Removal McDonough, GA | Mold Inspection After Leaks",
+    description: "Musty smell or mold after a leak in McDonough? We inspect, contain and remove it, then fix the moisture so it stays gone. Call (470) 745-9798.",
     url: "https://mcdonoughwaterdamagerestoration.us/mold-remediation/",
     siteName: "McDonough Water Damage Restoration",
     type: "website",
@@ -16,8 +16,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Mold Remediation McDonough, GA",
-    description: "Musty smell or mold after a leak in your McDonough home? We contain it, remove it and fix the moisture behind it. Call (470) 745-9798.",
+    title: "Mold Remediation & Removal McDonough, GA | Mold Inspection After Leaks",
+    description: "Musty smell or mold after a leak in McDonough? We inspect, contain and remove it, then fix the moisture so it stays gone. Call (470) 745-9798.",
     images: ["https://mcdonoughwaterdamagerestoration.us/images/mcdonough-mold-remediation-hero.jpg"],
   },
 };

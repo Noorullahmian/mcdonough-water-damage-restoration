@@ -3,12 +3,12 @@ import pages from "../../data/pages.json";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Water Damage Restoration Griffin, GA 30223",
-  description: "Crawl space water, burst pipe or flooding in Griffin? Local water damage crews extract and dry older and newer homes across Spalding County, 24/7.",
+  title: "Water Damage Restoration in Griffin, GA | Mold & Flood Cleanup 24/7",
+  description: "Water damage or mold in Griffin? Call (470) 745-9798. Local crews pull out the water, dry your home and remove mold, any hour.",
   alternates: { canonical: "https://mcdonoughwaterdamagerestoration.us/water-damage-restoration-griffin-ga/" },
   openGraph: {
-    title: "Water Damage Restoration Griffin, GA 30223",
-    description: "Crawl space water, burst pipe or flooding in Griffin? Local water damage crews extract and dry older and newer homes across Spalding County, 24/7.",
+    title: "Water Damage Restoration in Griffin, GA | Mold & Flood Cleanup 24/7",
+    description: "Water damage or mold in Griffin? Call (470) 745-9798. Local crews pull out the water, dry your home and remove mold, any hour.",
     url: "https://mcdonoughwaterdamagerestoration.us/water-damage-restoration-griffin-ga/",
     siteName: "McDonough Water Damage Restoration",
     type: "website",
@@ -16,8 +16,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Water Damage Restoration Griffin, GA 30223",
-    description: "Crawl space water, burst pipe or flooding in Griffin? Local water damage crews extract and dry older and newer homes across Spalding County, 24/7.",
+    title: "Water Damage Restoration in Griffin, GA | Mold & Flood Cleanup 24/7",
+    description: "Water damage or mold in Griffin? Call (470) 745-9798. Local crews pull out the water, dry your home and remove mold, any hour.",
     images: ["https://mcdonoughwaterdamagerestoration.us/images/mcdonough-water-damage-restoration-griffin-ga-hero.jpg"],
   },
 };

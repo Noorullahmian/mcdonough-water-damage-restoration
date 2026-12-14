@@ -3,12 +3,12 @@ import pages from "../../data/pages.json";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Crawl Space Water Removal McDonough, GA | Crawl Space Drying",
-  description: "Standing water or a musty, wet crawl space under your McDonough home? We pump it out, dry it and stop the moisture. Call (470) 745-9798.",
+  title: "Crawl Space Water Damage & Drying McDonough, GA | Wet Crawl Space Help",
+  description: "Standing water or a musty crawl space under your McDonough home? We pump it out, dry the joists and subfloor, and find the cause. Call (470) 745-9798.",
   alternates: { canonical: "https://mcdonoughwaterdamagerestoration.us/crawl-space-water-damage/" },
   openGraph: {
-    title: "Crawl Space Water Removal McDonough, GA | Crawl Space Drying",
-    description: "Standing water or a musty, wet crawl space under your McDonough home? We pump it out, dry it and stop the moisture. Call (470) 745-9798.",
+    title: "Crawl Space Water Damage & Drying McDonough, GA | Wet Crawl Space Help",
+    description: "Standing water or a musty crawl space under your McDonough home? We pump it out, dry the joists and subfloor, and find the cause. Call (470) 745-9798.",
     url: "https://mcdonoughwaterdamagerestoration.us/crawl-space-water-damage/",
     siteName: "McDonough Water Damage Restoration",
     type: "website",
@@ -16,8 +16,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Crawl Space Water Removal McDonough, GA | Crawl Space Drying",
-    description: "Standing water or a musty, wet crawl space under your McDonough home? We pump it out, dry it and stop the moisture. Call (470) 745-9798.",
+    title: "Crawl Space Water Damage & Drying McDonough, GA | Wet Crawl Space Help",
+    description: "Standing water or a musty crawl space under your McDonough home? We pump it out, dry the joists and subfloor, and find the cause. Call (470) 745-9798.",
     images: ["https://mcdonoughwaterdamagerestoration.us/images/mcdonough-crawl-space-water-damage-hero.jpg"],
   },
 };

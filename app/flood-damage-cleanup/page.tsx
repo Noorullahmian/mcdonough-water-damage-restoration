@@ -3,12 +3,12 @@ import pages from "../../data/pages.json";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Flood Damage Cleanup McDonough, GA Storm Water Removal 24/7",
-  description: "House flooded after heavy rain in McDonough? We remove floodwater, sanitize and dry your home, 24/7 across Henry County. Call (470) 745-9798.",
+  title: "Flood & Storm Damage Cleanup McDonough, GA | Storm Damage Repair 24/7",
+  description: "Flooded after a storm in McDonough? We pump out the water, clean up and dry your home, then handle the storm damage repair. Call (470) 745-9798, any hour.",
   alternates: { canonical: "https://mcdonoughwaterdamagerestoration.us/flood-damage-cleanup/" },
   openGraph: {
-    title: "Flood Damage Cleanup McDonough, GA Storm Water Removal 24/7",
-    description: "House flooded after heavy rain in McDonough? We remove floodwater, sanitize and dry your home, 24/7 across Henry County. Call (470) 745-9798.",
+    title: "Flood & Storm Damage Cleanup McDonough, GA | Storm Damage Repair 24/7",
+    description: "Flooded after a storm in McDonough? We pump out the water, clean up and dry your home, then handle the storm damage repair. Call (470) 745-9798, any hour.",
     url: "https://mcdonoughwaterdamagerestoration.us/flood-damage-cleanup/",
     siteName: "McDonough Water Damage Restoration",
     type: "website",
@@ -16,8 +16,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Flood Damage Cleanup McDonough, GA Storm Water Removal 24/7",
-    description: "House flooded after heavy rain in McDonough? We remove floodwater, sanitize and dry your home, 24/7 across Henry County. Call (470) 745-9798.",
+    title: "Flood & Storm Damage Cleanup McDonough, GA | Storm Damage Repair 24/7",
+    description: "Flooded after a storm in McDonough? We pump out the water, clean up and dry your home, then handle the storm damage repair. Call (470) 745-9798, any hour.",
     images: ["https://mcdonoughwaterdamagerestoration.us/images/mcdonough-flood-damage-cleanup-hero.jpg"],
   },
 };

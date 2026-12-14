@@ -3,12 +3,12 @@ import pages from "../../data/pages.json";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Burst Pipe Water Damage McDonough, GA",
-  description: "Pipe burst in your McDonough home? Shut off the water and call (470) 745-9798. We dry walls, ceilings and floors after frozen or broken pipes, 24/7.",
+  title: "Burst & Frozen Pipe Water Damage Cleanup | McDonough, GA 24/7",
+  description: "Pipe burst or froze in your McDonough home? Shut off the main valve, then call (470) 745-9798. We pull out the water and dry the walls, ceilings and floors.",
   alternates: { canonical: "https://mcdonoughwaterdamagerestoration.us/burst-pipe-water-damage/" },
   openGraph: {
-    title: "Burst Pipe Water Damage McDonough, GA",
-    description: "Pipe burst in your McDonough home? Shut off the water and call (470) 745-9798. We dry walls, ceilings and floors after frozen or broken pipes, 24/7.",
+    title: "Burst & Frozen Pipe Water Damage Cleanup | McDonough, GA 24/7",
+    description: "Pipe burst or froze in your McDonough home? Shut off the main valve, then call (470) 745-9798. We pull out the water and dry the walls, ceilings and floors.",
     url: "https://mcdonoughwaterdamagerestoration.us/burst-pipe-water-damage/",
     siteName: "McDonough Water Damage Restoration",
     type: "website",
@@ -16,8 +16,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Burst Pipe Water Damage McDonough, GA",
-    description: "Pipe burst in your McDonough home? Shut off the water and call (470) 745-9798. We dry walls, ceilings and floors after frozen or broken pipes, 24/7.",
+    title: "Burst & Frozen Pipe Water Damage Cleanup | McDonough, GA 24/7",
+    description: "Pipe burst or froze in your McDonough home? Shut off the main valve, then call (470) 745-9798. We pull out the water and dry the walls, ceilings and floors.",
     images: ["https://mcdonoughwaterdamagerestoration.us/images/mcdonough-burst-pipe-water-damage-hero.jpg"],
   },
 };

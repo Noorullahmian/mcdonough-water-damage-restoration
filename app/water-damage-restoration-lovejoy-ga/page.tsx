@@ -3,12 +3,12 @@ import pages from "../../data/pages.json";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Water Damage Restoration Lovejoy, GA 30250",
-  description: "Hidden leak, washer overflow or flooding in Lovejoy? Local water damage crews extract, dry and restore homes across 30250, 24/7. Call (470) 745-9798.",
+  title: "Water Extraction & Water Damage Restoration Lovejoy, GA | 24/7",
+  description: "Water on the floor in Lovejoy? Call (470) 745-9798 for emergency water removal and drying, day or night, from a crew next door in Henry County.",
   alternates: { canonical: "https://mcdonoughwaterdamagerestoration.us/water-damage-restoration-lovejoy-ga/" },
   openGraph: {
-    title: "Water Damage Restoration Lovejoy, GA 30250",
-    description: "Hidden leak, washer overflow or flooding in Lovejoy? Local water damage crews extract, dry and restore homes across 30250, 24/7. Call (470) 745-9798.",
+    title: "Water Extraction & Water Damage Restoration Lovejoy, GA | 24/7",
+    description: "Water on the floor in Lovejoy? Call (470) 745-9798 for emergency water removal and drying, day or night, from a crew next door in Henry County.",
     url: "https://mcdonoughwaterdamagerestoration.us/water-damage-restoration-lovejoy-ga/",
     siteName: "McDonough Water Damage Restoration",
     type: "website",
@@ -16,8 +16,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Water Damage Restoration Lovejoy, GA 30250",
-    description: "Hidden leak, washer overflow or flooding in Lovejoy? Local water damage crews extract, dry and restore homes across 30250, 24/7. Call (470) 745-9798.",
+    title: "Water Extraction & Water Damage Restoration Lovejoy, GA | 24/7",
+    description: "Water on the floor in Lovejoy? Call (470) 745-9798 for emergency water removal and drying, day or night, from a crew next door in Henry County.",
     images: ["https://mcdonoughwaterdamagerestoration.us/images/mcdonough-water-damage-restoration-lovejoy-ga-hero.jpg"],
   },
 };

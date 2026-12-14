@@ -3,12 +3,12 @@ import pages from "../../data/pages.json";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Water Damage Restoration Forest Park, GA 30297 24/7 Cleanup",
-  description: "Old pipes burst, sewer backup or flooded business in Forest Park? Local water damage crews extract, disinfect and dry homes and properties across 30297, 24/7.",
+  title: "Water Damage Restoration Forest Park, GA | Water Extraction & Cleanup 24/7",
+  description: "Water damage in Forest Park? Call (470) 745-9798. A local crew handles water extraction, flood cleanup and mold removal near Gillem and Hwy 54, any hour.",
   alternates: { canonical: "https://mcdonoughwaterdamagerestoration.us/water-damage-restoration-forest-park-ga/" },
   openGraph: {
-    title: "Water Damage Restoration Forest Park, GA 30297 24/7 Cleanup",
-    description: "Old pipes burst, sewer backup or flooded business in Forest Park? Local water damage crews extract, disinfect and dry homes and properties across 30297, 24/7.",
+    title: "Water Damage Restoration Forest Park, GA | Water Extraction & Cleanup 24/7",
+    description: "Water damage in Forest Park? Call (470) 745-9798. A local crew handles water extraction, flood cleanup and mold removal near Gillem and Hwy 54, any hour.",
     url: "https://mcdonoughwaterdamagerestoration.us/water-damage-restoration-forest-park-ga/",
     siteName: "McDonough Water Damage Restoration",
     type: "website",
@@ -16,8 +16,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Water Damage Restoration Forest Park, GA 30297 24/7 Cleanup",
-    description: "Old pipes burst, sewer backup or flooded business in Forest Park? Local water damage crews extract, disinfect and dry homes and properties across 30297, 24/7.",
+    title: "Water Damage Restoration Forest Park, GA | Water Extraction & Cleanup 24/7",
+    description: "Water damage in Forest Park? Call (470) 745-9798. A local crew handles water extraction, flood cleanup and mold removal near Gillem and Hwy 54, any hour.",
     images: ["https://mcdonoughwaterdamagerestoration.us/images/mcdonough-water-damage-restoration-forest-park-ga-hero.jpg"],
   },
 };

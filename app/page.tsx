@@ -3,12 +3,12 @@ import pages from "../data/pages.json";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "24/7 Water Damage Restoration in McDonough, GA",
-  description: "Water damage restoration in McDonough, GA starts the moment you call. Local water mitigation technicians remove the water, find the moisture you can't see.",
+  title: "Water Damage Restoration McDonough, GA | 24/7 Cleanup & Repair",
+  description: "Water damage in McDonough or Henry County? Call (470) 745-9798 any hour. A local crew removes the water, dries your home and handles cleanup and repair.",
   alternates: { canonical: "https://mcdonoughwaterdamagerestoration.us/" },
   openGraph: {
-    title: "24/7 Water Damage Restoration in McDonough, GA",
-    description: "Water damage restoration in McDonough, GA starts the moment you call. Local water mitigation technicians remove the water, find the moisture you can't see.",
+    title: "Water Damage Restoration McDonough, GA | 24/7 Cleanup & Repair",
+    description: "Water damage in McDonough or Henry County? Call (470) 745-9798 any hour. A local crew removes the water, dries your home and handles cleanup and repair.",
     url: "https://mcdonoughwaterdamagerestoration.us/",
     siteName: "McDonough Water Damage Restoration",
     type: "website",
@@ -16,8 +16,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "24/7 Water Damage Restoration in McDonough, GA",
-    description: "Water damage restoration in McDonough, GA starts the moment you call. Local water mitigation technicians remove the water, find the moisture you can't see.",
+    title: "Water Damage Restoration McDonough, GA | 24/7 Cleanup & Repair",
+    description: "Water damage in McDonough or Henry County? Call (470) 745-9798 any hour. A local crew removes the water, dries your home and handles cleanup and repair.",
     images: ["https://mcdonoughwaterdamagerestoration.us/images/mcdonough-home-hero.jpg"],
   },
 };
@@ -40,7 +40,7 @@ export default function Page() {
         telephone: "+1-470-745-9798",
         openingHours: "Mo-Su 00:00-24:00",
         areaServed: { "@type": "AdministrativeArea", name: "McDonough, GA 30252 and 30253 and Henry County" },
-        description: "24/7 water damage restoration for homes and businesses in McDonough and the south metro Atlanta area.",
+        description: "24/7 water damage restoration by IICRC-certified technicians for homes and businesses in McDonough and the south metro Atlanta area.",
       },
       {
         "@type": "WebSite",

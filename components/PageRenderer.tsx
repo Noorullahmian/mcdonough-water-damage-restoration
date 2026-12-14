@@ -89,18 +89,28 @@ const CITY_LINKS: Array<[string, string]> = [
   ["Jackson", "/water-damage-restoration-jackson-ga/"],
 ];
 
-function linkify(text: string, self: string, used: Set<string>, keyPrefix: string): React.ReactNode {
-  // Split on link phrases, first occurrence per target per page only.
+// Explicit doc-annotated links are stored in copy as [anchor](/path/).
+// They are the ONLY authority for those anchors: auto-linkify must never
+// consume a target that has an explicit anchor anywhere on the page.
+export const stripExplicit = (t: string) => t.replace(/\[([^\]]+)\]\((\/[^)]*)\)/g, "$1");
+function explicitTargets(blocks: Block[]): Set<string> {
+  const out = new Set<string>();
+  const scan = (t?: string) => { if (!t) return; for (const m of t.matchAll(/\[[^\]]+\]\((\/[^)]*)\)/g)) out.add(m[1]); };
+  blocks.forEach((b) => {
+    if ("text" in b) scan(b.text);
+    if (b.type === "ul") b.items.forEach(scan);
+    if (b.type === "faq") { scan(b.q); scan(b.a); }
+  });
+  return out;
+}
+function autoLinkify(text: string, self: string, used: Set<string>, explicit: Set<string>, keyPrefix: string): React.ReactNode {
   let parts: React.ReactNode[] = [text];
   for (const [re, href] of LINK_PHRASES) {
-    if (href === self || used.has(href)) continue;
+    if (href === self || used.has(href) || explicit.has(href)) continue;
     const next: React.ReactNode[] = [];
     let linked = false;
     parts.forEach((part, pi) => {
       if (typeof part !== "string" || linked) { next.push(part); return; }
-      // Round 9 fix: part.match() with a /g/ regex returns no .index, so the old code
-      // took the no-match branch every time and this function linked NOTHING sitewide
-      // (Round 8's "self-links []" was vacuous). A non-global exec returns the index.
       const m = new RegExp(re.source, "i").exec(part);
       if (!m || m.index === undefined) { next.push(part); return; }
       linked = true; used.add(href);
@@ -113,6 +123,19 @@ function linkify(text: string, self: string, used: Set<string>, keyPrefix: strin
     parts = next;
   }
   return <>{parts.map((p, i) => <React.Fragment key={i}>{p}</React.Fragment>)}</>;
+}
+function linkify(text: string, self: string, used: Set<string>, keyPrefix: string, explicit: Set<string> = new Set()): React.ReactNode {
+  const nodes: React.ReactNode[] = [];
+  const re = /\[([^\]]+)\]\((\/[^)]*)\)/g;
+  let last = 0; let m: RegExpExecArray | null; let k = 0;
+  while ((m = re.exec(text)) !== null) {
+    if (m.index > last) nodes.push(<React.Fragment key={`t${k++}`}>{autoLinkify(text.slice(last, m.index), self, used, explicit, `${keyPrefix}-pre${k}`)}</React.Fragment>);
+    if (m[2] === self) nodes.push(<React.Fragment key={`t${k++}`}>{m[1]}</React.Fragment>);
+    else { used.add(m[2]); nodes.push(<Link key={`x${k++}`} href={m[2]}>{m[1]}</Link>); }
+    last = m.index + m[0].length;
+  }
+  if (last < text.length) nodes.push(<React.Fragment key={`t${k++}`}>{autoLinkify(text.slice(last), self, used, explicit, `${keyPrefix}-post${k}`)}</React.Fragment>);
+  return <>{nodes}</>;
 }
 
 function cityLink(name: string, self: string): React.ReactNode {
@@ -136,7 +159,7 @@ export function ContactForm({ fields, submit }: { fields: string[]; submit: stri
       {sent ? (
         <div>
           <p><strong>Thank you. For an active leak or sewage, please call right away — calling is always faster.</strong></p>
-          <p><a className="btn btn-call" href={TEL}>Call {PHONE}</a></p>
+          <p><a className="btn btn-call" href={TEL}>{PHONE}</a></p>
           <p className="form-note">Online requests are not yet connected to a delivery address. Until the site owner connects one, calling is the confirmed way to reach a crew.</p>
         </div>
       ) : (
@@ -164,6 +187,7 @@ export default function PageRenderer({ page, heroImg, heroAlt, secondImg, second
   page: PageData; heroImg?: string; heroAlt?: string; secondImg?: string; secondAlt?: string; mapPlace: string; mapTitle: string; eyebrow: string;
 }) {
   const used = new Set<string>();
+  const explicit = explicitTargets(page.blocks);
   const self = page.slug;
   const blocks = page.blocks;
   const leadIdx = blocks.findIndex((b) => b.type === "p");
@@ -178,21 +202,25 @@ export default function PageRenderer({ page, heroImg, heroAlt, secondImg, second
   let secondInserted = false;
   const renderBlock = (b: Block, i: number): React.ReactNode => {
     switch (b.type) {
-      case "p": return <p key={i}>{linkify(b.text, self, used, `p${i}`)}</p>;
+      case "p": return <p key={i}>{linkify(b.text, self, used, `p${i}`, explicit)}</p>;
       case "step": return null; // handled in step groups below
       case "h2": return <h2 key={i}>{b.text}</h2>;
       case "h3": return <h3 key={i}>{b.text}</h3>;
-      case "cta": return <p key={i}><a className="btn btn-call" href={TEL}>Call {PHONE}</a></p>;
+      case "cta": return <p key={i}><a className="btn btn-call" href={TEL}>{PHONE}</a></p>;
       case "ul": {
         // Homepage "Areas We Serve" list (all items are city names) renders as image cards, not a plain list.
-        const cityItems = b.items.map((it) => CITY_LINKS.find(([n]) => it === `${n}, GA`));
+        const cityItems = b.items.map((it) => {
+          const ex = /^\[([^\]]+)\]\((\/water-damage-restoration-[^)]+)\)$/.exec(it.trim());
+          if (ex) return CITY_LINKS.find(([, href]) => href === ex[2]);
+          return CITY_LINKS.find(([n]) => it === `${n}, GA`);
+        });
         if (cityItems.length > 1 && cityItems.every(Boolean)) {
           return (
             <div className="area-grid" key={i}>{cityItems.map((city, j) => {
               const href = city![1];
               const citySlug = href.replace("/water-damage-restoration-", "").replace(/\//g, "");
               const area = (cardImages as Record<string, { src: string; alt: string }>)[`area:${citySlug}`];
-              const label = b.items[j];
+              const label = stripExplicit(b.items[j]);
               return (
                 <article className="area-card" key={j}>
                   {area && <div className="area-card-media"><img src={imgSrc(area.src)} alt={area.alt} loading="lazy" width="800" height="500" /></div>}
@@ -208,7 +236,7 @@ export default function PageRenderer({ page, heroImg, heroAlt, secondImg, second
           <ul key={i}>{b.items.map((it, j) => {
             const city = CITY_LINKS.find(([n]) => it === `${n}, GA`);
             if (city && city[1] !== self) return <li key={j}><Link href={city[1]}>{it}</Link></li>;
-            return <li key={j}>{linkify(it, self, used, `ul${i}-${j}`)}</li>;
+            return <li key={j}>{linkify(it, self, used, `ul${i}-${j}`, explicit)}</li>;
           })}</ul>
         );
       }
@@ -308,7 +336,7 @@ export default function PageRenderer({ page, heroImg, heroAlt, secondImg, second
       secBlocks.push(<ol className="steps" key={`steps-${secKey}-${secBlocks.length}`}>{g.items.map((s, j) => <li key={j}>{leadBold(s)}</li>)}</ol>);
     } else if (g.kind === "faqs") {
       secBlocks.push(<div key={`faq-${secKey}-${secBlocks.length}`}>{g.items.map((f, j) => (
-        <details className="faq-item" key={j}><summary>{f.q}</summary><p>{linkify(f.a, self, used, `faq${j}`)}</p></details>
+        <details className="faq-item" key={j} open><summary>{f.q}</summary><p>{linkify(f.a, self, used, `faq${j}`, explicit)}</p></details>
       ))}</div>);
     } else {
       g.items.forEach(([b, ri]) => {
@@ -339,7 +367,7 @@ export default function PageRenderer({ page, heroImg, heroAlt, secondImg, second
   ];
   const graph: Array<Record<string, unknown>> = [
     {
-      "@type": "WebPage", "@id": `${pageUrl}#webpage`, url: pageUrl, name: page.title,
+      "@type": self === "/contact-us/" ? "ContactPage" : "WebPage", "@id": `${pageUrl}#webpage`, url: pageUrl, name: page.title,
       isPartOf: { "@id": SITE_ID }, about: { "@id": ORG_ID },
       breadcrumb: { "@id": `${pageUrl}#breadcrumb` }, inLanguage: "en",
     },
@@ -405,7 +433,7 @@ export default function PageRenderer({ page, heroImg, heroAlt, secondImg, second
   }
   const faqSchema = faqs.length ? {
     "@type": "FAQPage",
-    mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+    mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: stripExplicit(f.a) } })),
   } : null;
   if (faqSchema) graph.push(faqSchema);
   const pageSchema = { "@context": "https://schema.org", "@graph": graph };
@@ -415,9 +443,9 @@ export default function PageRenderer({ page, heroImg, heroAlt, secondImg, second
         <div>
           <p className="hero-eyebrow">{eyebrow}</p>
           <h1>{page.h1}</h1>
-          {lead && <p className="lead">{lead}</p>}
+          {lead && <p className="lead">{linkify(lead, self, used, "lead", explicit)}</p>}
           <div className="hero-actions">
-            <a className="btn btn-call" href={TEL}>Call {PHONE}</a>
+            <a className="btn btn-call" href={TEL}>{PHONE}</a>
             <Link className="btn btn-outline" href={page.slug === "/contact-us/" ? "#contact-form" : "/contact-us/"}>Request Help</Link>
           </div>
           {trustChips.length > 0 && <div className="chips">{trustChips.map((c, i) => <span className="chip" key={i}>{c}</span>)}</div>}
